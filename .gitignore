@@ -17,3 +17,6 @@ Thumbs.db
 
 # Config
 opencode.jsonc
+
+# Session exports
+.sessions/

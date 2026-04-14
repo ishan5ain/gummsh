@@ -9,6 +9,7 @@ Gum provides beautiful terminal UI components (menus, inputs, selects, etc.) for
 ## Installation
 
 1. Install [gum](https://github.com/charmbracelet/gum?tab=readme-ov-file#installation):
+
    ```bash
    # macOS
    brew install gum
@@ -18,6 +19,7 @@ Gum provides beautiful terminal UI components (menus, inputs, selects, etc.) for
    ```
 
 2. Clone this repository:
+
    ```bash
    git clone https://github.com/yourusername/gummsh.git
    ```
@@ -25,11 +27,13 @@ Gum provides beautiful terminal UI components (menus, inputs, selects, etc.) for
 ## Usage
 
 Run any script directly:
+
 ```bash
 ./scripts/your-script.sh
 ```
 
 Or add to your PATH:
+
 ```bash
 export PATH="$HOME/gummsh/scripts:$PATH"
 ```
